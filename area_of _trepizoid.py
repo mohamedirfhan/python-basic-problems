@@ -1,0 +1,5 @@
+b1=int(input("Enter a breath1="))
+b2=int(input("Enter a breath2="))
+h=int(input("Enter a height="))
+a=(0.5*(b1+b2)*h)
+print("The area of Trepezoid is",a)
